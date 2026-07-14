@@ -27,24 +27,24 @@ resource "azurerm_resource_group" "rg2" {
 }
 
 
-variable "rg_name1" {
-  type = list(string)
-}
+# variable "rg_name1" {
+#   type = list(string)
+# }
 
-resource "azurerm_resource_group" "rg3" {
-  for_each = toset(var.rg_name1)
-  name     = each.value
-  location = "West Europe"
-}
+# resource "azurerm_resource_group" "rg3" {
+#   for_each = toset(var.rg_name1)
+#   name     = each.value
+#   location = "West Europe"
+# }
 
 
 
-variable "rg_name2" {
-  type = map(string)
-}
+# variable "rg_name2" {
+#   type = map(string)
+# }
 
-resource "azurerm_resource_group" "rg4" {
-  for_each = var.rg_name2
-  name     = each.key
-  location = each.value
-}
+# resource "azurerm_resource_group" "rg4" {
+#   for_each = var.rg_name2
+#   name     = each.key
+#   location = each.value
+# }
